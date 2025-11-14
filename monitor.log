@@ -1,0 +1,735 @@
+2025-11-13 23:01:06,234 INFO: Servidor SUB escuchando en tcp://*:5556
+2025-11-13 23:01:50,100 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:01:52,098 INFO: [machine-1][inventory] stock=80 capacity=80 (100.0%)
+2025-11-13 23:01:54,098 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:01:56,099 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:01:58,099 INFO: [machine-1][inventory] stock=5 capacity=50 (10.0%)
+2025-11-13 23:01:58,100 WARNING: ALERTA: [machine-1] inventario bajo: 10.0% (stock=5/50)
+2025-11-13 23:02:00,100 INFO: [machine-1][inventory] stock=95 capacity=100 (95.0%)
+2025-11-13 23:02:00,243 INFO: [machine-2][inventory] stock=35 capacity=50 (70.0%)
+2025-11-13 23:02:02,100 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:02:02,244 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:02:04,101 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:02:04,244 INFO: [machine-2][inventory] stock=21 capacity=100 (21.0%)
+2025-11-13 23:02:06,101 INFO: [machine-1][inventory] stock=30 capacity=100 (30.0%)
+2025-11-13 23:02:06,245 ERROR: [machine-2][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:02:08,102 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:02:08,245 ERROR: [machine-2][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:02:10,103 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:02:10,246 INFO: [machine-2][inventory] stock=14 capacity=50 (28.0%)
+2025-11-13 23:02:11,014 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:02:12,103 INFO: [machine-1][inventory] stock=47 capacity=50 (94.0%)
+2025-11-13 23:02:12,246 INFO: [machine-2][inventory] stock=1 capacity=80 (1.2%)
+2025-11-13 23:02:12,247 WARNING: ALERTA: [machine-2] inventario bajo: 1.2% (stock=1/80)
+2025-11-13 23:02:13,015 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:02:14,103 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:02:14,247 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:02:15,015 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:02:16,104 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:02:16,248 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:02:17,016 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:02:18,104 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:02:18,248 INFO: [machine-2][inventory] stock=23 capacity=80 (28.7%)
+2025-11-13 23:02:19,017 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:02:20,105 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:02:20,249 INFO: [machine-2][inventory] stock=47 capacity=100 (47.0%)
+2025-11-13 23:02:21,017 INFO: [machine-3][inventory] stock=71 capacity=100 (71.0%)
+2025-11-13 23:02:22,105 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:02:22,249 INFO: [machine-2][inventory] stock=42 capacity=50 (84.0%)
+2025-11-13 23:02:23,018 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:02:24,106 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:02:24,250 ERROR: [machine-2][error] code=202 message=payment_failed
+2025-11-13 23:02:25,019 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:02:26,107 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:02:26,251 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:02:27,020 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:02:28,108 INFO: [machine-1][inventory] stock=51 capacity=80 (63.7%)
+2025-11-13 23:02:28,251 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:02:29,020 INFO: [machine-3][inventory] stock=20 capacity=50 (40.0%)
+2025-11-13 23:02:30,109 INFO: [machine-1][inventory] stock=67 capacity=100 (67.0%)
+2025-11-13 23:02:30,252 ERROR: [machine-2][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:02:31,021 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:02:32,110 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:02:32,253 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:02:33,022 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:02:34,110 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:02:34,253 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:02:35,022 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:02:36,111 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:02:36,253 INFO: [machine-2][inventory] stock=55 capacity=80 (68.8%)
+2025-11-13 23:02:37,023 ERROR: [machine-3][error] code=101 message=motor_stall
+2025-11-13 23:02:38,111 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:02:38,254 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:02:39,024 INFO: [machine-3][inventory] stock=68 capacity=100 (68.0%)
+2025-11-13 23:02:40,112 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:02:40,255 INFO: [machine-2][inventory] stock=51 capacity=80 (63.7%)
+2025-11-13 23:02:41,024 INFO: [machine-3][inventory] stock=55 capacity=80 (68.8%)
+2025-11-13 23:02:42,113 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:02:42,255 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:02:43,025 INFO: [machine-3][inventory] stock=37 capacity=80 (46.2%)
+2025-11-13 23:02:44,113 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:02:44,256 INFO: [machine-2][inventory] stock=12 capacity=100 (12.0%)
+2025-11-13 23:02:44,256 WARNING: ALERTA: [machine-2] inventario bajo: 12.0% (stock=12/100)
+2025-11-13 23:02:45,025 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:02:46,114 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:02:46,257 INFO: [machine-2][inventory] stock=71 capacity=80 (88.8%)
+2025-11-13 23:02:47,026 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:02:48,114 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:02:48,257 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:02:49,027 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:02:50,114 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:02:50,258 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:02:51,027 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:02:52,115 INFO: [machine-1][inventory] stock=5 capacity=50 (10.0%)
+2025-11-13 23:02:52,115 WARNING: ALERTA: [machine-1] inventario bajo: 10.0% (stock=5/50)
+2025-11-13 23:02:52,258 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:02:53,028 INFO: [machine-3][inventory] stock=81 capacity=100 (81.0%)
+2025-11-13 23:02:54,116 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:02:54,259 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:02:56,116 INFO: [machine-1][inventory] stock=2 capacity=100 (2.0%)
+2025-11-13 23:02:56,116 WARNING: ALERTA: [machine-1] inventario bajo: 2.0% (stock=2/100)
+2025-11-13 23:02:56,260 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:02:58,261 INFO: [machine-2][inventory] stock=33 capacity=100 (33.0%)
+2025-11-13 23:03:00,261 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:04:51,772 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:04:53,772 INFO: [machine-1][inventory] stock=46 capacity=80 (57.5%)
+2025-11-13 23:04:55,773 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:04:57,773 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:04:59,773 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:05:01,774 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:05:03,775 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:05:05,775 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:05:07,775 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:05:09,776 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:05:11,776 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:05:12,611 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:05:13,777 INFO: [machine-1][inventory] stock=19 capacity=80 (23.8%)
+2025-11-13 23:05:14,612 INFO: [machine-2][inventory] stock=44 capacity=50 (88.0%)
+2025-11-13 23:05:15,777 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:05:16,613 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:05:17,778 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:05:18,613 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:05:19,446 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:05:19,779 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:05:20,614 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:05:21,447 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:05:21,779 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:05:22,614 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:05:23,447 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:05:23,780 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:05:24,615 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:05:25,448 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:05:25,780 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:05:26,615 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:05:27,448 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:05:27,781 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:05:28,616 INFO: [machine-2][inventory] stock=22 capacity=50 (44.0%)
+2025-11-13 23:05:29,449 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:05:29,781 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:05:30,617 ERROR: [machine-2][error] code=202 message=payment_failed
+2025-11-13 23:05:31,450 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:05:31,782 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:05:32,617 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:05:33,451 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:05:33,783 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:05:34,618 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:05:35,451 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:05:35,784 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:05:36,618 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:05:37,452 INFO: [machine-3][inventory] stock=53 capacity=100 (53.0%)
+2025-11-13 23:05:37,784 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:05:38,619 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:05:39,453 INFO: [machine-3][inventory] stock=38 capacity=80 (47.5%)
+2025-11-13 23:05:39,785 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:05:40,620 INFO: [machine-2][inventory] stock=11 capacity=80 (13.8%)
+2025-11-13 23:05:40,620 WARNING: ALERTA: [machine-2] inventario bajo: 13.8% (stock=11/80)
+2025-11-13 23:05:41,453 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:05:41,786 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:05:42,620 INFO: [machine-2][inventory] stock=26 capacity=100 (26.0%)
+2025-11-13 23:05:43,454 INFO: [machine-3][inventory] stock=14 capacity=50 (28.0%)
+2025-11-13 23:05:43,786 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:05:44,621 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:05:45,454 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:05:45,786 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:05:46,622 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:05:47,455 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:05:47,787 INFO: [machine-1][inventory] stock=23 capacity=80 (28.7%)
+2025-11-13 23:05:48,622 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:05:49,455 INFO: [machine-3][inventory] stock=13 capacity=50 (26.0%)
+2025-11-13 23:05:49,787 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:05:50,623 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:05:51,456 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:05:51,788 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:05:52,624 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:05:53,457 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:05:53,789 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:05:54,624 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:05:55,458 INFO: [machine-3][inventory] stock=47 capacity=80 (58.8%)
+2025-11-13 23:05:55,790 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:05:56,624 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:05:57,458 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:05:57,790 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:05:58,625 INFO: [machine-2][inventory] stock=10 capacity=50 (20.0%)
+2025-11-13 23:05:59,459 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:05:59,790 INFO: [machine-1][inventory] stock=35 capacity=100 (35.0%)
+2025-11-13 23:06:00,625 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:06:01,460 INFO: [machine-3][inventory] stock=41 capacity=80 (51.2%)
+2025-11-13 23:06:01,791 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:06:02,626 INFO: [machine-2][inventory] stock=58 capacity=100 (58.0%)
+2025-11-13 23:06:03,460 INFO: [machine-3][inventory] stock=43 capacity=50 (86.0%)
+2025-11-13 23:06:03,792 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:06:04,627 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:06:05,461 INFO: [machine-3][inventory] stock=44 capacity=100 (44.0%)
+2025-11-13 23:06:05,792 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:06:06,627 INFO: [machine-2][inventory] stock=70 capacity=80 (87.5%)
+2025-11-13 23:06:07,462 INFO: [machine-3][inventory] stock=61 capacity=80 (76.2%)
+2025-11-13 23:06:07,793 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:06:08,627 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:06:09,463 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:06:09,793 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:06:10,628 INFO: [machine-2][inventory] stock=88 capacity=100 (88.0%)
+2025-11-13 23:06:11,463 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:06:11,794 INFO: [machine-1][inventory] stock=64 capacity=80 (80.0%)
+2025-11-13 23:06:12,629 INFO: [machine-2][inventory] stock=6 capacity=100 (6.0%)
+2025-11-13 23:06:12,629 WARNING: ALERTA: [machine-2] inventario bajo: 6.0% (stock=6/100)
+2025-11-13 23:06:13,464 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:06:13,795 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:06:14,629 INFO: [machine-2][inventory] stock=59 capacity=100 (59.0%)
+2025-11-13 23:06:15,464 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:06:15,795 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:06:16,630 INFO: [machine-2][inventory] stock=6 capacity=100 (6.0%)
+2025-11-13 23:06:16,630 WARNING: ALERTA: [machine-2] inventario bajo: 6.0% (stock=6/100)
+2025-11-13 23:06:17,465 INFO: [machine-3][inventory] stock=58 capacity=100 (58.0%)
+2025-11-13 23:06:17,796 INFO: [machine-1][inventory] stock=36 capacity=50 (72.0%)
+2025-11-13 23:06:18,630 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:06:19,466 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:06:19,796 INFO: [machine-1][inventory] stock=63 capacity=100 (63.0%)
+2025-11-13 23:06:20,631 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:06:21,466 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:06:21,797 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:06:22,632 INFO: [machine-2][inventory] stock=44 capacity=80 (55.0%)
+2025-11-13 23:06:23,467 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:06:23,798 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:06:24,632 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:06:25,468 INFO: [machine-3][inventory] stock=19 capacity=50 (38.0%)
+2025-11-13 23:06:25,798 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:06:26,633 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:06:27,468 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:06:27,799 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:06:28,633 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:06:29,469 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:06:29,800 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:06:30,634 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:06:31,469 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:06:31,800 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:06:32,635 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:06:33,470 INFO: [machine-3][inventory] stock=50 capacity=80 (62.5%)
+2025-11-13 23:06:33,801 INFO: [machine-1][inventory] stock=11 capacity=80 (13.8%)
+2025-11-13 23:06:33,801 WARNING: ALERTA: [machine-1] inventario bajo: 13.8% (stock=11/80)
+2025-11-13 23:06:34,635 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:06:35,471 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:06:35,801 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:06:36,636 INFO: [machine-2][inventory] stock=40 capacity=50 (80.0%)
+2025-11-13 23:06:37,471 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:06:37,802 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:06:38,637 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:06:39,472 INFO: [machine-3][inventory] stock=2 capacity=80 (2.5%)
+2025-11-13 23:06:39,472 WARNING: ALERTA: [machine-3] inventario bajo: 2.5% (stock=2/80)
+2025-11-13 23:06:39,802 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:06:40,637 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:06:41,472 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:06:41,803 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:06:42,638 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:06:43,473 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:06:43,804 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:06:44,638 INFO: [machine-2][inventory] stock=36 capacity=80 (45.0%)
+2025-11-13 23:06:45,473 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:06:45,804 INFO: [machine-1][inventory] stock=29 capacity=80 (36.2%)
+2025-11-13 23:06:46,639 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:06:47,474 INFO: [machine-3][inventory] stock=7 capacity=50 (14.0%)
+2025-11-13 23:06:47,474 WARNING: ALERTA: [machine-3] inventario bajo: 14.0% (stock=7/50)
+2025-11-13 23:06:47,805 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:06:48,639 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:06:49,474 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:06:49,805 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:06:50,640 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:06:51,475 INFO: [machine-3][inventory] stock=18 capacity=50 (36.0%)
+2025-11-13 23:06:51,806 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:06:52,641 INFO: [machine-2][inventory] stock=39 capacity=100 (39.0%)
+2025-11-13 23:06:53,476 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:06:53,806 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:06:54,641 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:06:55,476 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:06:55,806 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:06:56,642 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:06:57,477 ERROR: [machine-3][error] code=101 message=motor_stall
+2025-11-13 23:06:57,807 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:06:58,643 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:06:59,477 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:06:59,808 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:07:00,643 INFO: [machine-2][inventory] stock=42 capacity=50 (84.0%)
+2025-11-13 23:07:01,478 ERROR: [machine-3][error] code=101 message=motor_stall
+2025-11-13 23:07:01,808 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:07:02,644 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:07:03,479 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:07:03,809 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:07:04,644 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:07:05,479 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:07:05,810 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:07:06,645 INFO: [machine-2][inventory] stock=28 capacity=80 (35.0%)
+2025-11-13 23:07:07,480 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:07:07,811 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:07:08,645 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:07:09,480 INFO: [machine-3][inventory] stock=69 capacity=80 (86.2%)
+2025-11-13 23:07:09,812 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:07:10,646 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:07:11,481 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:07:11,812 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:07:12,646 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:07:13,482 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:07:13,813 ERROR: [machine-1][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:07:14,647 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:07:15,482 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:07:15,813 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:07:16,648 INFO: [machine-2][inventory] stock=9 capacity=80 (11.2%)
+2025-11-13 23:07:16,648 WARNING: ALERTA: [machine-2] inventario bajo: 11.2% (stock=9/80)
+2025-11-13 23:07:17,482 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:07:17,814 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:07:18,649 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:07:19,483 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:07:19,814 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:07:20,650 INFO: [machine-2][inventory] stock=22 capacity=50 (44.0%)
+2025-11-13 23:07:21,483 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:07:21,815 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:07:22,650 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:07:23,484 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:07:23,816 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:07:24,651 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:07:25,484 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:07:25,816 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:07:26,651 INFO: [machine-2][inventory] stock=66 capacity=80 (82.5%)
+2025-11-13 23:07:27,485 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:07:27,817 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:07:28,652 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:07:29,486 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:07:29,817 INFO: [machine-1][inventory] stock=64 capacity=100 (64.0%)
+2025-11-13 23:07:30,652 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:07:31,487 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:07:31,818 INFO: [machine-1][inventory] stock=41 capacity=50 (82.0%)
+2025-11-13 23:07:32,653 INFO: [machine-2][inventory] stock=7 capacity=100 (7.0%)
+2025-11-13 23:07:32,653 WARNING: ALERTA: [machine-2] inventario bajo: 7.0% (stock=7/100)
+2025-11-13 23:07:33,491 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:07:33,818 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:07:34,654 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:07:35,492 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:07:35,819 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:07:36,654 INFO: [machine-2][inventory] stock=50 capacity=50 (100.0%)
+2025-11-13 23:07:37,492 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:07:37,820 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:07:38,655 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:07:39,493 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:07:39,820 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:07:40,656 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:07:41,493 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:07:41,821 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:07:42,656 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:07:43,494 INFO: [machine-3][inventory] stock=55 capacity=80 (68.8%)
+2025-11-13 23:07:43,821 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:07:44,656 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:07:45,495 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:07:45,822 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:07:46,657 INFO: [machine-2][inventory] stock=46 capacity=50 (92.0%)
+2025-11-13 23:07:47,495 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:07:47,822 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:07:48,658 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:07:49,496 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:07:49,823 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:07:50,658 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:07:51,496 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:07:51,824 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:07:52,659 INFO: [machine-2][inventory] stock=71 capacity=80 (88.8%)
+2025-11-13 23:07:53,497 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:07:53,824 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:07:54,659 INFO: [machine-2][inventory] stock=47 capacity=50 (94.0%)
+2025-11-13 23:07:55,498 INFO: [machine-3][inventory] stock=85 capacity=100 (85.0%)
+2025-11-13 23:07:55,825 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:07:56,660 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:07:57,498 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:07:57,826 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:07:58,661 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:07:59,499 INFO: [machine-3][inventory] stock=28 capacity=50 (56.0%)
+2025-11-13 23:07:59,826 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:08:00,661 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:08:01,499 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:08:01,827 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:08:02,661 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:08:03,500 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:08:03,828 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:08:04,662 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:08:05,501 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:08:05,830 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:08:06,662 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:08:07,502 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:08:07,830 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:08:08,663 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:08:09,502 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:08:09,831 INFO: [machine-1][inventory] stock=2 capacity=80 (2.5%)
+2025-11-13 23:08:09,831 WARNING: ALERTA: [machine-1] inventario bajo: 2.5% (stock=2/80)
+2025-11-13 23:08:10,663 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:08:11,503 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:08:11,832 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:12,664 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:08:13,504 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:08:13,832 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:08:14,665 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:08:15,505 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:08:15,833 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:08:16,665 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:08:17,505 INFO: [machine-3][inventory] stock=75 capacity=100 (75.0%)
+2025-11-13 23:08:17,833 INFO: [machine-1][inventory] stock=68 capacity=80 (85.0%)
+2025-11-13 23:08:18,666 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:08:19,506 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:08:19,834 INFO: [machine-1][inventory] stock=15 capacity=80 (18.8%)
+2025-11-13 23:08:19,834 WARNING: ALERTA: [machine-1] inventario bajo: 18.8% (stock=15/80)
+2025-11-13 23:08:20,667 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:08:21,506 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:08:21,835 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:22,667 INFO: [machine-2][inventory] stock=47 capacity=50 (94.0%)
+2025-11-13 23:08:23,507 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:08:23,836 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:24,667 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:08:25,508 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:08:25,836 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:26,668 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:08:27,508 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:08:27,837 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:28,668 INFO: [machine-2][inventory] stock=87 capacity=100 (87.0%)
+2025-11-13 23:08:29,509 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:08:29,838 INFO: [machine-1][inventory] stock=24 capacity=100 (24.0%)
+2025-11-13 23:08:30,669 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:08:31,510 INFO: [machine-3][inventory] stock=9 capacity=80 (11.2%)
+2025-11-13 23:08:31,510 WARNING: ALERTA: [machine-3] inventario bajo: 11.2% (stock=9/80)
+2025-11-13 23:08:31,838 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:08:32,669 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:08:33,510 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:08:33,839 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:08:34,670 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:08:35,511 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:08:35,839 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:08:36,671 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:08:37,512 INFO: [machine-3][inventory] stock=24 capacity=100 (24.0%)
+2025-11-13 23:08:37,840 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:08:38,671 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:08:39,512 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:08:39,840 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:08:40,672 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:08:41,513 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:08:41,841 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:42,672 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:08:43,513 INFO: [machine-3][inventory] stock=47 capacity=50 (94.0%)
+2025-11-13 23:08:43,842 INFO: [machine-1][inventory] stock=44 capacity=80 (55.0%)
+2025-11-13 23:08:44,673 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:08:45,514 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:08:45,842 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:08:46,673 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:08:47,515 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:08:47,843 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:08:48,674 INFO: [machine-2][inventory] stock=0 capacity=50 (0.0%)
+2025-11-13 23:08:48,674 WARNING: ALERTA: [machine-2] inventario bajo: 0.0% (stock=0/50)
+2025-11-13 23:08:49,515 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:08:49,843 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:08:50,674 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:08:51,516 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:08:51,844 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:52,675 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:08:53,517 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:08:53,845 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:54,675 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:08:55,517 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:08:55,845 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:08:56,676 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:08:57,518 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:08:57,846 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:08:58,676 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:08:59,519 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:08:59,846 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:09:00,677 INFO: [machine-2][inventory] stock=25 capacity=80 (31.2%)
+2025-11-13 23:09:01,519 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:09:01,847 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:09:02,678 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:09:03,520 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:09:03,848 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:09:04,678 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:09:05,521 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:09:05,848 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:09:06,679 INFO: [machine-2][inventory] stock=17 capacity=50 (34.0%)
+2025-11-13 23:09:07,521 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:09:07,849 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:09:08,679 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:09:09,522 INFO: [machine-3][inventory] stock=44 capacity=80 (55.0%)
+2025-11-13 23:09:09,850 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:09:10,680 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:09:11,522 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:09:11,851 INFO: [machine-1][inventory] stock=36 capacity=50 (72.0%)
+2025-11-13 23:09:12,681 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:09:13,523 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:09:13,852 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:09:14,681 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:09:15,523 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:09:15,852 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:09:16,681 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:09:17,524 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:09:17,853 INFO: [machine-1][inventory] stock=62 capacity=100 (62.0%)
+2025-11-13 23:09:18,682 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:09:19,525 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:09:19,853 ERROR: [machine-1][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:09:20,683 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:09:21,525 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:09:21,854 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:09:22,683 INFO: [machine-2][inventory] stock=55 capacity=80 (68.8%)
+2025-11-13 23:09:23,526 INFO: [machine-3][inventory] stock=20 capacity=50 (40.0%)
+2025-11-13 23:09:23,854 INFO: [machine-1][inventory] stock=2 capacity=100 (2.0%)
+2025-11-13 23:09:23,855 WARNING: ALERTA: [machine-1] inventario bajo: 2.0% (stock=2/100)
+2025-11-13 23:09:24,684 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:09:25,527 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:09:25,855 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:09:26,685 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:09:27,527 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:09:27,855 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:09:28,685 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:09:29,528 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:09:29,855 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:09:30,686 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:09:31,529 ERROR: [machine-3][error] code=101 message=motor_stall
+2025-11-13 23:09:31,856 INFO: [machine-1][inventory] stock=36 capacity=50 (72.0%)
+2025-11-13 23:09:32,686 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:09:33,529 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:09:33,857 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:09:34,687 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:09:35,529 INFO: [machine-3][inventory] stock=30 capacity=80 (37.5%)
+2025-11-13 23:09:35,857 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:09:36,688 ERROR: [machine-2][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:09:37,530 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:09:37,858 INFO: [machine-1][inventory] stock=66 capacity=100 (66.0%)
+2025-11-13 23:09:38,688 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:09:39,531 INFO: [machine-3][inventory] stock=21 capacity=50 (42.0%)
+2025-11-13 23:09:39,859 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:09:40,689 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:09:41,532 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:09:41,859 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:09:42,693 INFO: [machine-2][inventory] stock=36 capacity=50 (72.0%)
+2025-11-13 23:09:43,532 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:09:43,860 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:09:44,694 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:09:45,533 INFO: [machine-3][inventory] stock=69 capacity=100 (69.0%)
+2025-11-13 23:09:45,861 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:09:46,694 INFO: [machine-2][inventory] stock=9 capacity=100 (9.0%)
+2025-11-13 23:09:46,695 WARNING: ALERTA: [machine-2] inventario bajo: 9.0% (stock=9/100)
+2025-11-13 23:09:47,533 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:09:47,861 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:09:48,695 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:09:49,534 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:09:49,861 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:09:50,696 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:09:51,534 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:09:51,862 INFO: [machine-1][inventory] stock=77 capacity=100 (77.0%)
+2025-11-13 23:09:52,696 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:09:53,534 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:09:53,862 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:09:54,697 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:09:55,535 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:09:55,863 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:09:56,697 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:09:57,536 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:09:57,863 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:09:58,698 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:09:59,537 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:09:59,864 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:10:00,698 INFO: [machine-2][inventory] stock=7 capacity=80 (8.8%)
+2025-11-13 23:10:00,699 WARNING: ALERTA: [machine-2] inventario bajo: 8.8% (stock=7/80)
+2025-11-13 23:10:01,538 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:10:01,865 INFO: [machine-1][inventory] stock=94 capacity=100 (94.0%)
+2025-11-13 23:10:02,699 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:10:03,538 INFO: [machine-3][inventory] stock=18 capacity=100 (18.0%)
+2025-11-13 23:10:03,539 WARNING: ALERTA: [machine-3] inventario bajo: 18.0% (stock=18/100)
+2025-11-13 23:10:03,865 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:10:04,699 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:10:05,539 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:10:05,866 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:10:06,700 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:10:07,539 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:10:07,867 INFO: [machine-1][inventory] stock=15 capacity=50 (30.0%)
+2025-11-13 23:10:08,701 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:10:09,540 INFO: [machine-3][inventory] stock=72 capacity=80 (90.0%)
+2025-11-13 23:10:09,868 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:10:10,702 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:10:11,541 ERROR: [machine-3][error] code=101 message=motor_stall
+2025-11-13 23:10:11,868 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:10:12,702 ERROR: [machine-2][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:10:13,541 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:10:13,869 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:10:14,703 INFO: [machine-2][inventory] stock=20 capacity=80 (25.0%)
+2025-11-13 23:10:15,542 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:10:15,869 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:10:16,704 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:10:17,546 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:10:17,870 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:10:18,704 ERROR: [machine-2][error] code=202 message=payment_failed
+2025-11-13 23:10:19,547 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:10:19,870 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:10:20,705 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:10:21,547 INFO: [machine-3][inventory] stock=4 capacity=50 (8.0%)
+2025-11-13 23:10:21,548 WARNING: ALERTA: [machine-3] inventario bajo: 8.0% (stock=4/50)
+2025-11-13 23:10:21,871 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:10:22,706 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:10:23,548 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:10:23,872 ERROR: [machine-1][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:10:24,706 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:10:25,548 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:10:25,873 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:10:26,707 ERROR: [machine-2][error] code=202 message=payment_failed
+2025-11-13 23:10:27,549 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:10:27,873 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:10:28,708 ERROR: [machine-2][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:10:29,550 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:10:29,874 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:10:30,708 INFO: [machine-2][inventory] stock=57 capacity=100 (57.0%)
+2025-11-13 23:10:31,550 INFO: [machine-3][inventory] stock=2 capacity=100 (2.0%)
+2025-11-13 23:10:31,550 WARNING: ALERTA: [machine-3] inventario bajo: 2.0% (stock=2/100)
+2025-11-13 23:10:31,875 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:10:32,709 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:10:33,551 INFO: [machine-3][inventory] stock=16 capacity=80 (20.0%)
+2025-11-13 23:10:33,876 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:10:34,709 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:10:35,551 INFO: [machine-3][inventory] stock=13 capacity=80 (16.2%)
+2025-11-13 23:10:35,552 WARNING: ALERTA: [machine-3] inventario bajo: 16.2% (stock=13/80)
+2025-11-13 23:10:35,876 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:10:36,710 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:10:37,552 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:10:37,877 ERROR: [machine-1][error] code=202 message=payment_failed
+2025-11-13 23:10:38,710 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:10:39,553 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:10:39,877 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:10:40,711 INFO: [machine-2][inventory] stock=50 capacity=50 (100.0%)
+2025-11-13 23:10:41,554 INFO: [machine-3][inventory] stock=4 capacity=100 (4.0%)
+2025-11-13 23:10:41,554 WARNING: ALERTA: [machine-3] inventario bajo: 4.0% (stock=4/100)
+2025-11-13 23:10:41,878 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:10:42,712 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:10:43,554 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:10:43,878 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:10:44,712 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:10:45,555 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:10:45,879 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:10:46,713 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:10:47,556 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:10:47,880 INFO: [machine-1][inventory] stock=28 capacity=50 (56.0%)
+2025-11-13 23:10:48,714 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:10:49,557 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:10:49,881 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:10:50,714 ERROR: [machine-2][error] code=101 message=motor_stall
+2025-11-13 23:10:51,557 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:10:51,882 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:10:52,715 ERROR: [machine-2][error] code=202 message=payment_failed
+2025-11-13 23:10:53,558 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:10:53,882 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:10:54,716 INFO: [machine-2][inventory] stock=41 capacity=80 (51.2%)
+2025-11-13 23:10:55,558 INFO: [machine-3][inventory] stock=35 capacity=80 (43.8%)
+2025-11-13 23:10:55,883 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:10:56,716 ERROR: [machine-2][error] code=202 message=payment_failed
+2025-11-13 23:10:57,559 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:10:57,884 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:10:58,717 INFO: [machine-2][inventory] stock=40 capacity=50 (80.0%)
+2025-11-13 23:10:59,560 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:10:59,884 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:11:00,717 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:11:01,560 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:11:01,885 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:11:02,718 ERROR: [machine-2][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:11:03,561 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:11:03,885 INFO: [machine-1][inventory] stock=35 capacity=80 (43.8%)
+2025-11-13 23:11:04,718 INFO: [machine-2][inventory] stock=26 capacity=80 (32.5%)
+2025-11-13 23:11:05,561 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:11:05,885 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:11:06,719 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:11:07,562 ERROR: [machine-3][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:11:07,886 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:11:08,720 INFO: [machine-2][inventory] stock=95 capacity=100 (95.0%)
+2025-11-13 23:11:09,562 INFO: [machine-3][inventory] stock=91 capacity=100 (91.0%)
+2025-11-13 23:11:09,887 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:11:10,721 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:11:11,563 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:11:11,888 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:11:12,721 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:11:13,564 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:11:13,888 INFO: [machine-1][inventory] stock=81 capacity=100 (81.0%)
+2025-11-13 23:11:14,722 INFO: [machine-2][sale] item=paleta-3 amount=1
+2025-11-13 23:11:15,564 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:11:15,889 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:11:16,723 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:11:17,565 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:11:17,890 INFO: [machine-1][inventory] stock=22 capacity=80 (27.5%)
+2025-11-13 23:11:18,723 INFO: [machine-2][inventory] stock=86 capacity=100 (86.0%)
+2025-11-13 23:11:19,566 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:11:19,890 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:11:20,724 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:11:21,566 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:11:21,891 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:11:22,724 INFO: [machine-2][inventory] stock=34 capacity=50 (68.0%)
+2025-11-13 23:11:23,567 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:11:23,892 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:11:24,725 INFO: [machine-2][sale] item=paleta-1 amount=1
+2025-11-13 23:11:25,568 INFO: [machine-3][inventory] stock=67 capacity=80 (83.8%)
+2025-11-13 23:11:25,892 ERROR: [machine-1][error] code=101 message=motor_stall
+2025-11-13 23:11:26,726 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:11:27,568 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:11:27,892 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:11:28,727 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:11:29,569 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:11:29,893 INFO: [machine-1][inventory] stock=89 capacity=100 (89.0%)
+2025-11-13 23:11:30,727 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:11:31,569 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:11:31,894 INFO: [machine-1][inventory] stock=27 capacity=80 (33.8%)
+2025-11-13 23:11:32,728 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:11:33,570 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:11:33,894 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:11:34,729 INFO: [machine-2][inventory] stock=45 capacity=80 (56.2%)
+2025-11-13 23:11:35,571 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:11:35,895 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:11:36,730 INFO: [machine-2][sale] item=paleta-4 amount=1
+2025-11-13 23:11:37,571 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:11:37,895 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:11:38,730 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:11:39,571 INFO: [machine-3][inventory] stock=71 capacity=80 (88.8%)
+2025-11-13 23:11:39,896 INFO: [machine-1][sale] item=paleta-5 amount=1
+2025-11-13 23:11:40,731 ERROR: [machine-2][error] code=303 message=temperature_sensor_fault
+2025-11-13 23:11:41,572 INFO: [machine-3][sale] item=paleta-5 amount=1
+2025-11-13 23:11:41,897 INFO: [machine-1][sale] item=paleta-4 amount=1
+2025-11-13 23:11:42,731 INFO: [machine-2][inventory] stock=17 capacity=100 (17.0%)
+2025-11-13 23:11:42,732 WARNING: ALERTA: [machine-2] inventario bajo: 17.0% (stock=17/100)
+2025-11-13 23:11:43,572 INFO: [machine-3][inventory] stock=19 capacity=80 (23.8%)
+2025-11-13 23:11:43,898 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:11:44,732 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:11:45,573 INFO: [machine-3][inventory] stock=33 capacity=100 (33.0%)
+2025-11-13 23:11:45,898 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:11:46,732 INFO: [machine-2][inventory] stock=0 capacity=100 (0.0%)
+2025-11-13 23:11:46,733 WARNING: ALERTA: [machine-2] inventario bajo: 0.0% (stock=0/100)
+2025-11-13 23:11:47,574 ERROR: [machine-3][error] code=202 message=payment_failed
+2025-11-13 23:11:47,898 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:11:48,733 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:11:49,574 INFO: [machine-3][sale] item=paleta-6 amount=1
+2025-11-13 23:11:49,899 INFO: [machine-1][sale] item=paleta-3 amount=1
+2025-11-13 23:11:50,733 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:11:51,575 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:11:51,899 INFO: [machine-1][sale] item=paleta-2 amount=1
+2025-11-13 23:11:52,734 INFO: [machine-2][sale] item=paleta-5 amount=1
+2025-11-13 23:11:53,575 INFO: [machine-3][sale] item=paleta-4 amount=1
+2025-11-13 23:11:53,900 INFO: [machine-1][inventory] stock=27 capacity=50 (54.0%)
+2025-11-13 23:11:54,735 INFO: [machine-2][inventory] stock=56 capacity=80 (70.0%)
+2025-11-13 23:11:55,576 INFO: [machine-3][sale] item=paleta-3 amount=1
+2025-11-13 23:11:55,901 INFO: [machine-1][sale] item=paleta-6 amount=1
+2025-11-13 23:11:56,735 INFO: [machine-2][sale] item=paleta-2 amount=1
+2025-11-13 23:11:57,577 INFO: [machine-3][sale] item=paleta-1 amount=1
+2025-11-13 23:11:57,901 INFO: [machine-1][sale] item=paleta-1 amount=1
+2025-11-13 23:11:58,735 INFO: [machine-2][sale] item=paleta-6 amount=1
+2025-11-13 23:11:59,577 INFO: [machine-3][sale] item=paleta-2 amount=1
+2025-11-13 23:11:59,902 ERROR: [machine-1][error] code=101 message=motor_stall
